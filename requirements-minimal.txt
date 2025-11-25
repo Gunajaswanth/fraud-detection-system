@@ -1,0 +1,39 @@
+# MINIMAL REQUIREMENTS - Phase 1 (Week 1-2)
+# Install these first to get started quickly
+
+# Core Data Processing
+pandas
+numpy
+scikit-learn
+
+# ML Models
+xgboost
+lightgbm
+
+# Web Framework (essential for API)
+fastapi
+uvicorn
+
+# Database & Cache
+redis
+sqlalchemy
+psycopg2-binary
+
+# Utilities
+python-dotenv
+pyyaml
+requests
+click
+
+# Monitoring
+prometheus-client
+
+# JSON Logging
+python-json-logger
+
+# Will add later when needed:
+# - pyspark (heavy, install when starting Week 3)
+# - kafka-python (install when starting Week 3)
+# - mlflow (install when starting Week 4)
+# - shap (install when starting Week 6)
+# - feast (install when needed)
